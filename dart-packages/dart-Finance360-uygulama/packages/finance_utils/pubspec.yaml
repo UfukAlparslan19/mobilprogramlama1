@@ -1,0 +1,11 @@
+name: finance_utils
+description: Finans360 icin saf Dart finansal hesaplama, butce ve dogrulama paketi.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.9.2
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0
