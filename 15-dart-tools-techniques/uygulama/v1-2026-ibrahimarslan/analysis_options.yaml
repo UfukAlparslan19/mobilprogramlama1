@@ -1,0 +1,33 @@
+# Bu dosya, `dart analyze` / `flutter analyze` ve IDE'lerin bu projeyi
+# nasıl analiz edeceğini belirler (bkz. https://dart.dev/tools/analysis).
+
+# 1) Hazır kural kümesini dahil et: Flutter'ın önerdiği lint'ler.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  # Üretilmiş platform klasörlerini analiz etme.
+  # Örnek "hasta" dosyaları kasıtlı olarak kurallara uymuyor; projenin
+  # kendi analizine katılmasınlar (CLI demosunda kullanılıyorlar).
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - example/hastalar/**
+  # 2) Önem düzeylerini değiştir: kullanılmayan yerel değişken hata olsun.
+  errors:
+    unused_local_variable: error
+
+# 3) Ek lint kuralları (Kod Kliniği'nin uyguladığı kuralların bir kısmı).
+linter:
+  rules:
+    - prefer_single_quotes
+    - prefer_final_locals
+    - avoid_init_to_null
+    - prefer_is_empty
+    - unnecessary_new
+    - curly_braces_in_flow_control_structures
+    - empty_catches
+
+# 4) `dart format` ayarı (varsayılan sayfa genişliği 80).
+formatter:
+  page_width: 80

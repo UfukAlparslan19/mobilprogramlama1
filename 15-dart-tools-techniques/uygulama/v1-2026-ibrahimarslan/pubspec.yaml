@@ -1,0 +1,43 @@
+name: kod_klinigi
+description: "Dart Kod Kliniği — Dart Tools & Techniques ders uygulaması"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  # Gerçek Dart araç motorları:
+  analyzer: ^14.7.0 # `dart analyze`'ın kullandığı ayrıştırıcı (parser) ve AST
+  dart_style: ^3.1.14 # `dart format`'ın biçimlendirme motoru
+  args: ^2.7.0 # CLI (bin/kod_klinigi.dart) bayrak ayrıştırma
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+    - family: JetBrainsMono
+      fonts:
+        - asset: assets/fonts/JetBrainsMono-Regular.ttf
+        - asset: assets/fonts/JetBrainsMono-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/JetBrainsMono-Bold.ttf
+          weight: 700

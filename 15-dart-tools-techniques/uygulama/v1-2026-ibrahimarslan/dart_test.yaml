@@ -1,0 +1,5 @@
+# Ekran görüntüsü (golden) testleri font işlemesi makineden makineye
+# değiştiği için varsayılan `flutter test` çalıştırmasında atlanır.
+tags:
+  screenshots:
+    skip: "Üretmek için: flutter test --run-skipped --tags screenshots --update-goldens"
